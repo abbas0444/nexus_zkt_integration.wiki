@@ -77,7 +77,7 @@ bench --site your-site set-config allow_tests true
 bench --site your-site run-tests --app nexus_zkt_integration
 ```
 
-105 tests. Twenty-seven of them are plain `unittest` and need no site, because
+106 tests. Twenty-seven of them are plain `unittest` and need no site, because
 `punch.py` needs none.
 
 | File | Covers |
